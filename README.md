@@ -1,50 +1,58 @@
-<!-- Theme: GitHub dark canvas (#0D1117) · panel #161B22 · border #30363D · accent amber #F0B429 / coral #FF7B54 -->
+<!-- Palette: #080D1B space · #101A32 navy · #172554 nebula · #3B82F6 blue · #38BDF8 cyan · #8B5CF6 violet · #CBD5E1 starlight -->
 
-<div align="center">
+<p align="center">
+  <img src="assets/hero-space.svg" alt="Asadullah Nasir. Software Engineering Student, AI Explorer. An orbit diagram with a ringed planet and three satellites for AI, cloud and software." width="100%" />
+</p>
 
-<img src="assets/header.svg" alt="Syed Asadullah Nasir, CS student, Cloud and DevOps, Java and C++" width="100%" />
+<p align="center">
+  <em>Building practical software and exploring intelligent systems.</em>
+</p>
 
-<br />
+<p align="center">
+  <a href="https://github.com/Syed-Asadullah-Nasir"><img src="assets/btn-github.svg" alt="GitHub" height="48" /></a>
+  <a href="https://www.linkedin.com/in/asadullah-nasir/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="48" /></a>
+  <a href="mailto:asadullahnasir.dev@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="48" /></a>
+</p>
 
-<a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-F0B429?style=flat-square&logo=gmail&logoColor=0D1117" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/your-handle"><img src="https://img.shields.io/badge/LinkedIn-F0B429?style=flat-square&logo=linkedin&logoColor=0D1117" alt="LinkedIn" /></a>
-<a href="https://github.com/Syed-Asadullah-Nasir?tab=repositories"><img src="https://img.shields.io/badge/Repositories-F0B429?style=flat-square&logo=github&logoColor=0D1117" alt="Repositories" /></a>
+<img src="assets/space-divider.svg" alt="" width="100%" />
 
-<img src="assets/divider.svg" alt="" width="100%" />
+## 👨‍💻 About Me
 
-</div>
+- BS Software Engineering student at FAST-NUCES, Lahore.
+- Interested in software development and building practical applications.
+- Interested in AI/ML and intelligent systems.
+- Interested in cloud technologies and software engineering.
 
-### `01` About
+## 🎓 Education
 
-```yaml
-name:     Syed Asadullah Nasir
-role:     Computer Science Student
-focus:    [Cloud Computing, DevOps, Backend Development]
-building: [Loan Processing Chatbot, BlockedExe]
-learning: [AWS, Docker, Linux, CI/CD, Kubernetes]
-open_to:  [Internships, Collaboration, Open Source]
-```
+- **BS Software Engineering**, FAST-NUCES, Lahore
+- Currently pursuing undergraduate studies
 
-### `02` Toolbox
+## 🛠️ Technologies & Skills
 
-<img src="assets/stack.svg" alt="Languages: Java, C++, Python. Cloud and DevOps path: Linux, Git, Docker, AWS, CI/CD, Kubernetes, Terraform" width="100%" />
+<p align="center">
+  <img src="assets/tech-arsenal.svg" alt="Programming languages: C++, Java, Python, JavaScript, SQL. Frontend: HTML5, CSS3, React (learning). Backend: Java, Spring Boot, JDBC. Databases: MySQL, SQL Server. AI and data science (learning): NumPy, Pandas, Jupyter, Anaconda. Cloud and tools: Git, GitHub, IntelliJ IDEA, VS Code, Jira, AWS (learning)." width="480" />
+</p>
 
-### `03` Projects
+## 🔬 Areas of Interest
 
-<a href="https://github.com/Syed-Asadullah-Nasir/Loan-Processing-Chatbot"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Syed-Asadullah-Nasir&repo=Loan-Processing-Chatbot&bg_color=0D1117&border_color=30363D&title_color=F0B429&text_color=8B949E&icon_color=FF7B54&border_radius=12" alt="Loan-Processing-Chatbot" /></a>
-<a href="https://github.com/Syed-Asadullah-Nasir/BlockedExe"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Syed-Asadullah-Nasir&repo=BlockedExe&bg_color=0D1117&border_color=30363D&title_color=F0B429&text_color=8B949E&icon_color=FF7B54&border_radius=12" alt="BlockedExe" /></a>
+I am interested in, and passionate about learning more about:
 
-### `04` Activity
+- Artificial intelligence, machine learning and computer vision
+- Cloud computing and scalable infrastructure
+- Software architecture and system design
+- Astronomy and how it meets technology
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Syed-Asadullah-Nasir&show_icons=true&hide_title=true&bg_color=0D1117&border_color=30363D&text_color=8B949E&icon_color=F0B429&border_radius=12" alt="GitHub stats" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Syed-Asadullah-Nasir&layout=compact&hide_title=true&bg_color=0D1117&border_color=30363D&text_color=8B949E&border_radius=12" alt="Top languages" />
+<img src="assets/space-divider.svg" alt="" width="100%" />
 
-<img width="99%" src="https://streak-stats.demolab.com/?user=Syed-Asadullah-Nasir&background=0D1117&border=30363D&stroke=30363D&ring=F0B429&fire=FF7B54&currStreakNum=E6EDF3&currStreakLabel=F0B429&sideNums=E6EDF3&sideLabels=8B949E&dates=6E7681&border_radius=12&card_width=700" alt="Contribution streak" />
+## 📊 GitHub Activity & Contact
 
-<div align="center">
+<img src="assets/activity.svg" alt="Contribution galaxy: a year of GitHub contributions shown as tiles that brighten as an orbital scan passes, with streaks and most-used languages." width="100%" />
 
-<img src="assets/divider.svg" alt="" width="100%" />
+<p align="center">
+  <a href="https://github.com/Syed-Asadullah-Nasir"><img src="assets/btn-github.svg" alt="GitHub" height="48" /></a>
+  <a href="https://www.linkedin.com/in/asadullah-nasir/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="48" /></a>
+  <a href="mailto:asadullahnasir.dev@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="48" /></a>
+</p>
 
-<sub><code>while (alive) { learn(); build(); ship(); }</code></sub>
-
-</div>
+<p align="center"><sub>asadullahnasir.dev@gmail.com</sub></p>
