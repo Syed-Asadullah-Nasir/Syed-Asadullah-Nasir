@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="230" viewBox="0 0 960 230" fill="none" role="img" aria-label="Languages: Java, C++, Python. Cloud and DevOps learning path: Linux, Git, Docker, AWS, CI/CD, Kubernetes, Terraform">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#30363D" opacity="0.6"/>
+    </pattern>
+  </defs>
+  <g font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" text-anchor="middle">
+    <rect width="960" height="230" rx="12" fill="#0D1117"/>
+    <rect width="960" height="230" rx="12" fill="url(#dots)"/>
+
+    <!-- languages -->
+    <text x="40" y="48" font-size="11" letter-spacing="2" text-anchor="start" fill="#F0B429">LANGUAGES</text>
+    <g fill="#161B22" stroke="#30363D">
+      <rect x="40"  y="62" width="64" height="34" rx="17"/>
+      <rect x="116" y="62" width="56" height="34" rx="17"/>
+      <rect x="184" y="62" width="80" height="34" rx="17"/>
+    </g>
+    <g fill="#E6EDF3">
+      <text x="72"  y="83.5">Java</text>
+      <text x="144" y="83.5">C++</text>
+      <text x="224" y="83.5">Python</text>
+    </g>
+
+    <!-- cloud path -->
+    <text x="40" y="146" font-size="11" letter-spacing="2" text-anchor="start" fill="#F0B429">CLOUD &amp; DEVOPS PATH</text>
+    <text x="832" y="146" font-size="11" text-anchor="end" fill="#8B949E">currently learning</text>
+    <path d="M40 187H832" stroke="#30363D" stroke-dasharray="4 4"/>
+    <circle r="4" fill="#F0B429">
+      <animateMotion path="M40 187H832" dur="5.6s" repeatCount="indefinite"/>
+    </circle>
+
+    <g fill="#161B22" stroke="#30363D">
+      <rect x="40"  y="170" width="72"  height="34" rx="17"><animate attributeName="stroke" values="#30363D;#F0B429;#30363D;#30363D" keyTimes="0;0.08;0.3;1" dur="5.6s" begin="0.1s" repeatCount="indefinite"/></rect>
+      <rect x="152" y="170" width="56"  height="34" rx="17"><animate attributeName="stroke" values="#30363D;#F0B429;#30363D;#30363D" keyTimes="0;0.08;0.3;1" dur="5.6s" begin="0.85s" repeatCount="indefinite"/></rect>
+      <rect x="248" y="170" width="80"  height="34" rx="17"><animate attributeName="stroke" values="#30363D;#F0B429;#30363D;#30363D" keyTimes="0;0.08;0.3;1" dur="5.6s" begin="1.6s" repeatCount="indefinite"/></rect>
+      <rect x="368" y="170" width="56"  height="34" rx="17"><animate attributeName="stroke" values="#30363D;#F0B429;#30363D;#30363D" keyTimes="0;0.08;0.3;1" dur="5.6s" begin="2.35s" repeatCount="indefinite"/></rect>
+      <rect x="464" y="170" width="72"  height="34" rx="17"><animate attributeName="stroke" values="#30363D;#F0B429;#30363D;#30363D" keyTimes="0;0.08;0.3;1" dur="5.6s" begin="3.1s" repeatCount="indefinite"/></rect>
+      <rect x="576" y="170" width="112" height="34" rx="17"><animate attributeName="stroke" values="#30363D;#F0B429;#30363D;#30363D" keyTimes="0;0.08;0.3;1" dur="5.6s" begin="4.05s" repeatCount="indefinite"/></rect>
+      <rect x="728" y="170" width="104" height="34" rx="17"><animate attributeName="stroke" values="#30363D;#F0B429;#30363D;#30363D" keyTimes="0;0.08;0.3;1" dur="5.6s" begin="5.1s" repeatCount="indefinite"/></rect>
+    </g>
+    <g fill="#E6EDF3">
+      <text x="76"  y="191.5">Linux</text>
+      <text x="180" y="191.5">Git</text>
+      <text x="288" y="191.5">Docker</text>
+      <text x="396" y="191.5">AWS</text>
+      <text x="500" y="191.5">CI/CD</text>
+      <text x="632" y="191.5">Kubernetes</text>
+      <text x="780" y="191.5">Terraform</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="959" height="229" rx="11.5" stroke="#30363D"/>
+</svg>
