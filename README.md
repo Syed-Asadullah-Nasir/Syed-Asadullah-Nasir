@@ -12,8 +12,8 @@
 - 🛠️ Building **desktop apps, backend systems and ML experiments** in Java, C++ and Python
 - 🧩 Drawn to **problem solving**: algorithms, data structures and clean architecture
 - 🤖 Exploring **AI/ML** with scikit-learn, TensorFlow and PyTorch
-- 💬 Ask me about **Java, Spring Boot, C++, AI/ML** or how to design systems that hold up
-- 🧠 Fun fact: in deep learning, bigger models can get **better again after they overfit**. It's called *double descent*, and it breaks the classic textbook curve.
+- 💬 Happy to chat about **Java, Spring Boot, C++, AI/ML**, or designing systems that hold up
+- 🧠 Rabbit hole: in deep learning, bigger models can get **better again after they overfit**. It's called *double descent*, and it breaks the classic textbook curve.
 
 ## Tech Stack
 
