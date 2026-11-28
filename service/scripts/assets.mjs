@@ -171,15 +171,16 @@ ${sparkles}
   });
 }
 
-// ---------------------------------------------------------------- quote (896 x 88: a 72px card plus room to float)
+// ---------------------------------------------------------------- quote (896 x 112: a 95px card plus room to float)
 
 function quote() {
   const W = 896;
-  const H = 88;
+  const H = 112;
+  const QUOTE = 'I was born not knowing and have only had a little time to change that here and there.';
+  const WHO = '\u2014 Richard Feynman';
   const style = [
     `.hq-mark{font:400 30px ${FONT.serif};fill:${COLOR.sky};fill-opacity:.75}`,
     `.hq-text{font:italic 400 18px ${FONT.serif};fill:${COLOR.text}}`,
-    `.hq-bar{font:300 18px ${FONT.sans};fill:${COLOR.borderStrong}}`,
     `.hq-who{font:400 12px ${FONT.mono};fill:${COLOR.skyLight}}`,
     '.hq-sway{transform-box:fill-box;transform-origin:center}',
     '@keyframes hq-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}',
@@ -196,20 +197,21 @@ function quote() {
   const defs =
     '<linearGradient id="hq-tint" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8" stop-opacity=".09"/><stop offset="1" stop-color="#818cf8" stop-opacity=".09"/></linearGradient>' +
     '<radialGradient id="hq-glow"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>';
-  // One centred <text> chunk, so the mark, quote, divider and attribution centre together.
+  // Two centred <text> lines: the mark and quote on line 1, the attribution on line 2.
   const body = `<g class="hq-float"><g class="hq-sway">
-<rect x="1.5" y="8.5" width="${W - 3}" height="71" rx="11.5" fill="#11161f"/>
-<rect x="1.5" y="8.5" width="${W - 3}" height="71" rx="11.5" fill="url(#hq-tint)"/>
-<ellipse class="hq-glow" cx="${W / 2}" cy="44" rx="330" ry="34" fill="url(#hq-glow)" opacity=".16"/>
-<rect x="1.5" y="8.5" width="${W - 3}" height="71" rx="11.5" stroke="${COLOR.borderStrong}"/>
-<text x="${W / 2}" y="50" text-anchor="middle"><tspan class="hq-mark" dy="4">&#8220;</tspan><tspan class="hq-text" dx="10" dy="-4">What I cannot create, I do not understand.</tspan><tspan class="hq-bar" dx="18">|</tspan><tspan class="hq-who" dx="18">Richard Feynman, 1988</tspan></text>
+<rect x="1.5" y="8.5" width="${W - 3}" height="95" rx="11.5" fill="#11161f"/>
+<rect x="1.5" y="8.5" width="${W - 3}" height="95" rx="11.5" fill="url(#hq-tint)"/>
+<ellipse class="hq-glow" cx="${W / 2}" cy="56" rx="330" ry="40" fill="url(#hq-glow)" opacity=".16"/>
+<rect x="1.5" y="8.5" width="${W - 3}" height="95" rx="11.5" stroke="${COLOR.borderStrong}"/>
+<text x="${W / 2}" y="50" text-anchor="middle"><tspan class="hq-mark" dy="4">&#8220;</tspan><tspan class="hq-text" dx="10" dy="-4">${esc(QUOTE)}</tspan></text>
+<text class="hq-who" x="${W / 2}" y="76" text-anchor="middle">${esc(WHO)}</text>
 </g></g>`;
   return svgDocument({
     prefix: 'hq',
     width: W,
     height: H,
-    title: 'What I cannot create, I do not understand. Richard Feynman, 1988',
-    desc: 'A quote found on Richard Feynman\u2019s blackboard at the time of his death in 1988, on a card that floats gently.',
+    title: `${QUOTE} ${WHO}`,
+    desc: 'A quote by Richard Feynman, on a card that floats gently.',
     style,
     defs,
     body,

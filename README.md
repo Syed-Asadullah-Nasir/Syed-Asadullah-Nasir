@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Syed-Asadullah-Nasir/Syed-Asadullah-Nasir/main/assets/quote.svg" width="100%" alt="&quot;What I cannot create, I do not understand.&quot; Richard Feynman, 1988" />
+  <img src="https://raw.githubusercontent.com/Syed-Asadullah-Nasir/Syed-Asadullah-Nasir/main/assets/quote.svg" width="100%" alt="&quot;I was born not knowing and have only had a little time to change that here and there.&quot; — Richard Feynman" />
 </p>
 
 ## About
