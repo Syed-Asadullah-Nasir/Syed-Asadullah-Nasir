@@ -1,0 +1,5 @@
+node_modules/
+public/
+lib/stack.generated.js
+.env
+.vercel/

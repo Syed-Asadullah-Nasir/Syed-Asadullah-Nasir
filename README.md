@@ -1,58 +1,38 @@
-<!-- Palette: #080D1B space · #101A32 navy · #172554 nebula · #3B82F6 blue · #38BDF8 cyan · #8B5CF6 violet · #CBD5E1 starlight -->
-
 <p align="center">
-  <img src="assets/hero-space.svg" alt="Asadullah Nasir. Software Engineering Student, AI Explorer. An orbit diagram with a ringed planet and three satellites for AI, cloud and software." width="100%" />
+  <img src="https://raw.githubusercontent.com/Syed-Asadullah-Nasir/Syed-Asadullah-Nasir/main/assets/hero.svg" width="100%" alt="Asadullah Nasir, Software Engineer and Problem Solver, working on software development and AI/ML. A spiral galaxy turns slowly beside the name." />
 </p>
 
 <p align="center">
-  <em>Building practical software and exploring intelligent systems.</em>
+  <img src="https://raw.githubusercontent.com/Syed-Asadullah-Nasir/Syed-Asadullah-Nasir/main/assets/quote.svg" width="100%" alt="&quot;What I cannot create, I do not understand.&quot; Richard Feynman, 1988" />
 </p>
+
+## About
+
+- 🎓 **Software Engineering student** at FAST-NUCES
+- 🛠️ Building **desktop apps, backend systems and ML experiments** in Java, C++ and Python
+- 🧩 Drawn to **problem solving**: algorithms, data structures and clean architecture
+- 🤖 Exploring **AI/ML** with scikit-learn, TensorFlow and PyTorch
+- 💬 Ask me about **Java, Spring Boot, C++, AI/ML** or how to design systems that hold up
+- 🧠 Fun fact: in deep learning, bigger models can get **better again after they overfit**. It's called *double descent*, and it breaks the classic textbook curve.
+
+## Tech Stack
 
 <p align="center">
-  <a href="https://github.com/Syed-Asadullah-Nasir"><img src="assets/btn-github.svg" alt="GitHub" height="48" /></a>
-  <a href="https://www.linkedin.com/in/asadullah-nasir/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="48" /></a>
-  <a href="mailto:asadullahnasir.dev@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="48" /></a>
+  <img src="https://syed-asadullah-nasir.vercel.app/api/stack" width="100%" alt="Tech stack. Languages: C++, Java, Python, JavaScript, SQL. Frontend: HTML5, CSS3, React, JavaFX, Swing, AWT, SFML. Backend: Spring Boot, Hibernate, JDBC. Databases: MySQL, MS SQL Server, MongoDB. DevOps and CI/CD: Git, GitHub, AWS. AI and ML: scikit-learn, TensorFlow, PyTorch, NumPy, Pandas. Tools: IntelliJ IDEA, VS Code, JUnit 5, Jupyter, Jira. Currently exploring: Computer Vision, System Design, Cloud Architecture." />
 </p>
 
-<img src="assets/space-divider.svg" alt="" width="100%" />
-
-## 👨‍💻 About Me
-
-- BS Software Engineering student at FAST-NUCES, Lahore.
-- Interested in software development and building practical applications.
-- Interested in AI/ML and intelligent systems.
-- Interested in cloud technologies and software engineering.
-
-## 🎓 Education
-
-- **BS Software Engineering**, FAST-NUCES, Lahore
-- Currently pursuing undergraduate studies
-
-## 🛠️ Technologies & Skills
+## Activity
 
 <p align="center">
-  <img src="assets/tech-arsenal.svg" alt="Programming languages: C++, Java, Python, JavaScript, SQL. Frontend: HTML5, CSS3, React (learning). Backend: Java, Spring Boot, JDBC. Databases: MySQL, SQL Server. AI and data science (learning): NumPy, Pandas, Jupyter, Anaconda. Cloud and tools: Git, GitHub, IntelliJ IDEA, VS Code, Jira, AWS (learning)." width="480" />
+  <img src="https://syed-asadullah-nasir.vercel.app/api/activity" width="100%" alt="Live GitHub activity: contributions in the last 12 months, current and longest streak, the contribution grid with a small ship clearing the busiest days, and top languages." />
 </p>
 
-## 🔬 Areas of Interest
+## Connect
 
-I am interested in, and passionate about learning more about:
-
-- Artificial intelligence, machine learning and computer vision
-- Cloud computing and scalable infrastructure
-- Software architecture and system design
-- Astronomy and how it meets technology
-
-<img src="assets/space-divider.svg" alt="" width="100%" />
-
-## 📊 GitHub Activity & Contact
-
-<img src="assets/activity.svg" alt="Contribution galaxy: a year of GitHub contributions shown as tiles that brighten as an orbital scan passes, with streaks and most-used languages." width="100%" />
+Open to internships, collaboration and good conversations about code.
 
 <p align="center">
-  <a href="https://github.com/Syed-Asadullah-Nasir"><img src="assets/btn-github.svg" alt="GitHub" height="48" /></a>
-  <a href="https://www.linkedin.com/in/asadullah-nasir/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="48" /></a>
-  <a href="mailto:asadullahnasir.dev@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="48" /></a>
+  <a href="https://www.linkedin.com/in/asadullah-nasir"><img src="https://raw.githubusercontent.com/Syed-Asadullah-Nasir/Syed-Asadullah-Nasir/main/assets/connect-linkedin.svg" width="32%" alt="LinkedIn: Let's connect" /></a>
+  <a href="mailto:syed.asad492495@gmail.com"><img src="https://raw.githubusercontent.com/Syed-Asadullah-Nasir/Syed-Asadullah-Nasir/main/assets/connect-email.svg" width="32%" alt="Email: Say hello" /></a>
+  <a href="https://github.com/Syed-Asadullah-Nasir"><img src="https://raw.githubusercontent.com/Syed-Asadullah-Nasir/Syed-Asadullah-Nasir/main/assets/connect-github.svg" width="32%" alt="GitHub: See my work" /></a>
 </p>
-
-<p align="center"><sub>asadullahnasir.dev@gmail.com</sub></p>

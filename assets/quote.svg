@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="88" viewBox="0 0 896 88" fill="none" role="img" aria-labelledby="hq-title hq-desc">
+<title id="hq-title">What I cannot create, I do not understand. Richard Feynman, 1988</title>
+<desc id="hq-desc">A quote found on Richard Feynman’s blackboard at the time of his death in 1988, on a card that floats gently.</desc>
+<style>.hq-mark{font:400 30px Georgia, 'Times New Roman', serif;fill:#38bdf8;fill-opacity:.75}
+.hq-text{font:italic 400 18px Georgia, 'Times New Roman', serif;fill:#e6edf3}
+.hq-bar{font:300 18px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;fill:#30363d}
+.hq-who{font:400 12px ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;fill:#7dd3fc}
+.hq-sway{transform-box:fill-box;transform-origin:center}
+@keyframes hq-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes hq-sway{0%,100%{transform:rotate(0)}25%{transform:rotate(.25deg)}75%{transform:rotate(-.25deg)}}
+@keyframes hq-glow{0%,100%{opacity:.12}50%{opacity:.22}}
+@keyframes hq-pulse{0%,100%{fill-opacity:.6}50%{fill-opacity:.85}}
+@media (prefers-reduced-motion:no-preference){.hq-float{animation:hq-float 6s ease-in-out infinite}.hq-sway{animation:hq-sway 9s ease-in-out infinite}.hq-glow{animation:hq-glow 6s ease-in-out infinite}.hq-mark{animation:hq-pulse 5s ease-in-out infinite}}</style>
+<defs><linearGradient id="hq-tint" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8" stop-opacity=".09"/><stop offset="1" stop-color="#818cf8" stop-opacity=".09"/></linearGradient><radialGradient id="hq-glow"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient></defs>
+<g class="hq-float"><g class="hq-sway">
+<rect x="1.5" y="8.5" width="893" height="71" rx="11.5" fill="#11161f"/>
+<rect x="1.5" y="8.5" width="893" height="71" rx="11.5" fill="url(#hq-tint)"/>
+<ellipse class="hq-glow" cx="448" cy="44" rx="330" ry="34" fill="url(#hq-glow)" opacity=".16"/>
+<rect x="1.5" y="8.5" width="893" height="71" rx="11.5" stroke="#30363d"/>
+<text x="448" y="50" text-anchor="middle"><tspan class="hq-mark" dy="4">&#8220;</tspan><tspan class="hq-text" dx="10" dy="-4">What I cannot create, I do not understand.</tspan><tspan class="hq-bar" dx="18">|</tspan><tspan class="hq-who" dx="18">Richard Feynman, 1988</tspan></text>
+</g></g>
+</svg>

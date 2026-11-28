@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="76" viewBox="0 0 288 76" fill="none" role="img" aria-labelledby="cc1-title cc1-desc">
+<title id="cc1-title">Email: Say hello</title>
+<desc id="cc1-desc">Link card for Email.</desc>
+
+<defs><linearGradient id="cc1-tint" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ea4335" stop-opacity=".16"/><stop offset=".7" stop-color="#ea4335" stop-opacity="0"/></linearGradient></defs>
+<rect x=".5" y=".5" width="287" height="75" rx="11.5" fill="#161b22"/>
+<rect x=".5" y=".5" width="287" height="75" rx="11.5" fill="url(#cc1-tint)" stroke="#30363d"/>
+<rect x="18" y="18" width="40" height="40" rx="10" fill="#ea4335"/>
+<g transform="translate(38 38)"><g stroke="#ffffff" stroke-width="1.8" stroke-linejoin="round"><rect x="-9" y="-6.5" width="18" height="13" rx="2"/><path d="M-8.2 -5.2L0 1.4L8.2 -5.2"/></g></g>
+<text x="74" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#e6edf3">Email</text>
+<text x="74" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#8b949e">Say hello</text>
+</svg>

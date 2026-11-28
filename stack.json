@@ -1,0 +1,52 @@
+[
+  { "category": "Languages", "emoji": "💻", "items": [
+    { "name": "C++", "icon": "cplusplus", "color": "#00599C" },
+    { "name": "Java", "icon": "openjdk", "color": "#ED8B00" },
+    { "name": "Python", "icon": "python", "color": "#FFD43B" },
+    { "name": "JavaScript", "icon": "javascript", "color": "#F7DF1E" },
+    { "name": "SQL", "color": "#38bdf8" }
+  ] },
+  { "category": "Frontend", "emoji": "🎨", "items": [
+    { "name": "HTML5", "icon": "html5", "color": "#E34F26" },
+    { "name": "CSS3", "icon": "css", "color": "#1572B6" },
+    { "name": "React", "icon": "react", "color": "#61DAFB" },
+    { "name": "JavaFX", "color": "#38bdf8" },
+    { "name": "Swing", "color": "#ED8B00" },
+    { "name": "AWT", "color": "#f59e0b" },
+    { "name": "SFML", "icon": "sfml", "color": "#8CC445" }
+  ] },
+  { "category": "Backend", "emoji": "⚙️", "items": [
+    { "name": "Spring Boot", "icon": "springboot", "color": "#6DB33F" },
+    { "name": "Hibernate", "icon": "hibernate", "color": "#BCAE79" },
+    { "name": "JDBC", "color": "#8b5cf6" }
+  ] },
+  { "category": "Databases", "emoji": "🗄️", "items": [
+    { "name": "MySQL", "icon": "mysql", "color": "#4479A1" },
+    { "name": "MS SQL Server", "color": "#CC2927" },
+    { "name": "MongoDB", "icon": "mongodb", "color": "#47A248" }
+  ] },
+  { "category": "DevOps & CI/CD", "emoji": "☁️", "items": [
+    { "name": "Git", "icon": "git", "color": "#F05032" },
+    { "name": "GitHub", "icon": "github", "color": "#e6edf3" },
+    { "name": "AWS", "color": "#FF9900" }
+  ] },
+  { "category": "AI & ML", "emoji": "🤖", "items": [
+    { "name": "scikit-learn", "icon": "scikitlearn", "color": "#F7931E" },
+    { "name": "TensorFlow", "icon": "tensorflow", "color": "#FF6F00" },
+    { "name": "PyTorch", "icon": "pytorch", "color": "#EE4C2C" },
+    { "name": "NumPy", "icon": "numpy", "color": "#4DABCF" },
+    { "name": "Pandas", "icon": "pandas", "color": "#a78bfa" }
+  ] },
+  { "category": "Tools", "emoji": "🧰", "items": [
+    { "name": "IntelliJ IDEA", "icon": "intellijidea", "color": "#fb7185" },
+    { "name": "VS Code", "color": "#3b82f6" },
+    { "name": "JUnit 5", "icon": "junit5", "color": "#25A162" },
+    { "name": "Jupyter", "icon": "jupyter", "color": "#F37626" },
+    { "name": "Jira", "icon": "jira", "color": "#2684FF" }
+  ] },
+  { "category": "Currently Exploring", "emoji": "🔭", "items": [
+    { "name": "Computer Vision", "color": "#7dd3fc" },
+    { "name": "System Design", "color": "#818cf8" },
+    { "name": "Cloud Architecture", "color": "#58a6ff" }
+  ] }
+]
