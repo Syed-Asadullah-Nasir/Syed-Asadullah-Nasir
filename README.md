@@ -18,7 +18,7 @@
 ## Tech Stack
 
 <p align="center">
-  <img src="https://syed-asadullah-nasir.vercel.app/api/stack" width="100%" alt="Tech stack. Languages: C++, Java, Python, JavaScript, SQL. Frontend: HTML5, CSS3, React, JavaFX, Swing, AWT, SFML. Backend: Spring Boot, Hibernate, JDBC. Databases: MySQL, MS SQL Server, MongoDB. DevOps and CI/CD: Git, GitHub, AWS. AI and ML: scikit-learn, TensorFlow, PyTorch, NumPy, Pandas. Tools: IntelliJ IDEA, VS Code, JUnit 5, Jupyter, Jira. Currently exploring: Computer Vision, System Design, Cloud Architecture." />
+  <img src="https://syed-asadullah-nasir.vercel.app/api/stack" width="100%" alt="Tech stack. Languages: C, C++, Java, Python, JavaScript, SQL. Frontend: HTML5, CSS3, React, JavaFX, Swing, AWT, SFML. Backend: Spring Boot, Hibernate, JDBC. Databases: MySQL, MS SQL Server, MongoDB. DevOps and CI/CD: Git, GitHub, AWS. AI and ML: scikit-learn, TensorFlow, PyTorch, NumPy, Pandas. Tools: IntelliJ IDEA, VS Code, JUnit 5, Jupyter, Jira. Currently exploring: Computer Vision, System Design, Cloud Architecture." />
 </p>
 
 ## Activity
