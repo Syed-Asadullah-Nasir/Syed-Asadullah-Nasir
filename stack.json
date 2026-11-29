@@ -1,5 +1,6 @@
 [
   { "category": "Languages", "emoji": "💻", "items": [
+    { "name": "C", "icon": "c", "color": "#A8B9CC" },
     { "name": "C++", "icon": "cplusplus", "color": "#00599C" },
     { "name": "Java", "icon": "openjdk", "color": "#ED8B00" },
     { "name": "Python", "icon": "python", "color": "#FFD43B" },
@@ -35,7 +36,8 @@
     { "name": "TensorFlow", "icon": "tensorflow", "color": "#FF6F00" },
     { "name": "PyTorch", "icon": "pytorch", "color": "#EE4C2C" },
     { "name": "NumPy", "icon": "numpy", "color": "#4DABCF" },
-    { "name": "Pandas", "icon": "pandas", "color": "#a78bfa" }
+    { "name": "Pandas", "icon": "pandas", "color": "#a78bfa" },
+    { "name": "Matplotlib", "color": "#11557c" }
   ] },
   { "category": "Tools", "emoji": "🧰", "items": [
     { "name": "IntelliJ IDEA", "icon": "intellijidea", "color": "#fb7185" },
